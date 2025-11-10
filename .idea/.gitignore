@@ -1,0 +1,33 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Maven/Gradle build output (in case)
+target/
+build/
+
+# Java Class files
+*.class
+
+# IntelliJ Shelf
+shelf/
+
+# IntelliJ workspace
+workspace.xml
+
+# Default IntelliJ
+*.iws
+*.ipr
+
+# Build output (your project has 'out')
+out/
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
